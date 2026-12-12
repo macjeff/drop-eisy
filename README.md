@@ -1,0 +1,98 @@
+# Drop
+
+**Version 2.0.0**
+
+Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
+
+**Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
+
+## New in 2.0.0
+- **One program for every leak:** the controller shows Active Leaks, and leak devices send On when a leak starts and Off when it clears.
+- **Running-too-long alarm:** catch a running toilet, an open hose or a burst pipe.
+- **Water Use:** week, month, last month and year totals, overnight use, and water cost at your price.
+- **Water Watch:** low pressure alarm and 7-day pressure range.
+- **Water History:** every month of the year, this year, last year and costs.
+- **Yearly service reminders, per device:** each filter, the softener and reverse osmosis keep their own last service date and have a Mark Serviced Today button.
+- **UV Filter:** bulb last changed, next change date, yearly reminder and a Bulb Changed Today button. Drop does not report a UV light, so it cannot tell you if the lamp fails.
+- **Projections and warnings:** projected monthly use and cost, possible slow leak, high use, use while away, and an optional automatic water shutoff.
+- **Items Needing Attention:** one number to watch.
+- **Softener and salt:** days since regeneration, days of capacity left, days since salt was added.
+- **Sump and alert sensor:** power outage count, minutes without power, times triggered.
+- **Freeze, cartridge and short-cycling warnings** for leak detectors, reverse osmosis filters and pump controllers.
+- **Device health:** lowest battery, silent device and last leak, by name.
+- **Restart Plugin** command.
+
+## Fixed in 2.0.0
+- Salt Level low was never shown.
+- Pump Status was never shown.
+- Alert sensors stopped updating after a plugin restart.
+- Alert sensor Power Lost showed the temperature.
+- Filters were added as softeners.
+- Fields a device does not report were removed (pressure on softener and filter; bypass, battery and pressure on salt sensor).
+- Reverse osmosis TDS readings above 100 ppm and pressure above 100 psi were out of range.
+
+## Updating from 1.x
+Your devices, names, folders and programs stay. After updating, unplug each DROP Hub for 10 seconds and plug it back in, so it announces its devices.
+
+## Connect your Drop system (one time)
+1. Find your eisy's IP address (your router's device list, or the address you type to open eisy-ui). Reserve it in your router so it never changes.
+2. In the Drop app (or Drop on the web) open **System | Advanced | Configure MQTT**. Enter the eisy's IP address and port **1884**. Any user name and password will do.
+3. Restart this plugin.
+4. Unplug each DROP Hub for 10 seconds and plug it back in, so it announces its devices. Do this after updating from 1.x too. You only need to do it once: the plugin remembers your devices after that.
+
+## Settings (Custom Parameters)
+They are added for you. Change a value, then press **Save Changes**.
+
+- **water_cost**: your price per 1,000 gallons, used for the cost fields. 0 shows $0.00. Add your sewer price if it is charged by water used. If your bill is per 100 cubic feet (CCF), divide that price by 0.748.
+- **run_alarm_minutes**: minutes of non-stop water flow before *Running Too Long* turns on. Default 30. 0 turns the alarm off.
+- **low_pressure**: PSI below which *Low Pressure* turns on. Default 40.
+- **overnight_start** and **overnight_end**: hours (0-23) counted as overnight use. Default 1 and 5.
+- **freeze_temp**: degrees F at or below which a leak detector shows *Freeze Warning*. Default 38.
+- **cartridge_warn**: percent left at which a reverse osmosis filter shows *Replace Cartridge*. Default 10.
+- **low_battery**: percent at or below which a battery counts as low. Default 20.
+- **stale_hours**: hours without a report before a device counts as not reporting. Default 24.
+- **overnight_limit**: gallons used overnight that turn on *Possible Slow Leak*. Default 30. 0 turns it off.
+- **high_use_percent**: *High Use Today* turns on when today reaches this percent of your 30-day average. Default 150. 0 turns it off.
+- **away_limit**: gallons used in Away mode that turn on *Water Used While Away*. Default 10. 0 turns it off.
+- **auto_shutoff_minutes**: shuts the water OFF after this many minutes of non-stop flow. Default 0, which never shuts it off. Think about irrigation, pool filling and softener cycles before you set it. You turn the water back on yourself.
+- **service_interval_days**: days between services. Default 365.
+- **Service date - (device name)**: the last service date of one device, like 2026-08-01. A line is added for each device that needs yearly service.
+
+The Configuration page also has a checkbox, **I have a UV filter**. Check it and save to add the *UV Filter* device; uncheck it to remove the device. It is off by default.
+
+## Yearly service reminders
+Filters, the water softener and the UV bulb need service once a year. eisy reminds you from the date saved for **each device**, and cannot tell that you did the work, so **click the button on that device when service is done**.
+
+**Starting out.** You do not tell the plugin what you own. After Drop finds your equipment, the Configuration page gets one line for each device that needs service, for example *Service date - Aeration Filter*. Check **I have a UV filter** to get *Service date - UV Filter*. Then either:
+- type the date it was last serviced, like 2026-08-01, and save; or
+- if you do not know the date, leave it blank and press the button the next time you service it.
+
+**Where to type a date:** in eisy-ui open this plugin, then **Configuration**. In the list of Custom Parameters find *Service date - (the device)*, type the date as year-month-day, and press **Save Changes**. Devices serviced on different days simply get different dates.
+
+**When it is due,** eisy shows a notice for this plugin, the device shows Service Due and it sends On (use that in a program for a push or email).
+
+| Device | Button to click when done |
+|---|---|
+| Each filter, softener, reverse osmosis filter | **Mark Serviced Today** |
+| UV Filter | **Bulb Changed Today** |
+
+The button saves today's date in that device's line, clears the warning and starts the next year. Each device keeps its own date. Valves, sensors and pumps need no service and have no reminder.
+
+## Good to know
+- Totals and counts start the day you install this version. Earlier history is not available.
+- **-1** in a "Days Since" or "Minutes Since" field means it has not happened since you installed.
+- A service date of **0** or *Not set* means no last service date has been entered for that device.
+- *Running Too Long* is a warning. To shut the water off, make a program that does it.
+
+## Example programs
+- If the *Service Due* of a filter or softener, or *Bulb Change Due* of the UV Filter, is Yes: send a reminder that says which button to press afterwards.
+- If Drop *Items Needing Attention* is above 0: send a daily notification.
+- If Drop *Active Leaks* is above 0: turn the water off and send a notification.
+- If Water Watch *Running Too Long* is Yes: send a notification.
+- If Alert sensor *Power Lost* is Yes: send a notification.
+- If Drop *Devices Not Reporting* is above 0: check your sensors.
+
+## Please note
+This plugin is not made or endorsed by Chandler Systems or DROP. It is a protection aid, not a guarantee: do not rely on it as your only leak protection. Devices are supported from their published data; not every model has been tested on real hardware.
+
+Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
