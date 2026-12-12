@@ -32,13 +32,13 @@ Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks t
 - Reverse osmosis TDS readings above 100 ppm and pressure above 100 psi were out of range.
 
 ## Updating from 1.x
-Your devices, names, folders and programs stay. After updating, unplug each DROP Hub for 10 seconds and plug it back in, so it announces its devices.
+Your devices, names, folders and programs stay. After updating, restart each Hub so it announces its devices: in the Drop app, **System | Advanced**, menu (...) on the Hub, **Restart Hub** (or unplug it for 10 seconds).
 
 ## Connect your Drop system (one time)
 1. Find your eisy's IP address (your router's device list, or the address you type to open eisy-ui). Reserve it in your router so it never changes.
 2. In the Drop app (or Drop on the web) open **System | Advanced | Configure MQTT**. Enter the eisy's IP address and port **1884**. Any user name and password will do.
 3. Restart this plugin.
-4. Unplug each DROP Hub for 10 seconds and plug it back in, so it announces its devices. Do this after updating from 1.x too. You only need to do it once: the plugin remembers your devices after that.
+4. Make each Hub announce its devices: in the Drop app or web go to **System | Advanced**, open the menu (...) on each Hub and choose **Restart Hub**. Unplugging the Hub for 10 seconds does the same. Do this after updating from 1.x too. You only need to do it once: the plugin remembers your devices after that.
 
 ## Settings (Custom Parameters)
 They are added for you. Change a value, then press **Save Changes**.
