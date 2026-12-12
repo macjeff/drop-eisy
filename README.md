@@ -2,13 +2,13 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.0**
+**Version 2.0.1**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
 
-## New in 2.0.0
+## New in 2.0.1
 - **One program for every leak:** the controller shows Active Leaks, and leak devices send On when a leak starts and Off when it clears.
 - **Running-too-long alarm:** catch a running toilet, an open hose or a burst pipe.
 - **Water Use:** week, month, last month and year totals, overnight use, and water cost at your price.
@@ -24,7 +24,7 @@ Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks t
 - **Device health:** lowest battery, silent device and last leak, by name.
 - **Restart Plugin** command.
 
-## Fixed in 2.0.0
+## Fixed in 2.0.1
 - Salt Level low was never shown.
 - Pump Status was never shown.
 - Alert sensors stopped updating after a plugin restart.
@@ -53,7 +53,7 @@ They are added for you. Change a value, then press **Save Changes**.
 - **cartridge_warn**: percent left at which a reverse osmosis filter shows *Replace Cartridge*. Default 10.
 - **low_battery**: percent at or below which a battery counts as low. Default 20.
 - **stale_hours**: hours without a report before a device counts as not reporting. Default 24.
-- **overnight_limit**: gallons used overnight that turn on *Possible Slow Leak*. Default 30. 0 turns it off.
+- **overnight_limit**: gallons used overnight that turn on *Possible Slow Leak*. Default 30. 0 turns it off. It is judged after the overnight hours end, and only when water ran in every one of those hours, so a softener regeneration or filter backwash does not set it off.
 - **high_use_percent**: *High Use Today* turns on when today reaches this percent of your 30-day average. Default 150. 0 turns it off.
 - **away_limit**: gallons used in Away mode that turn on *Water Used While Away*. Default 10. 0 turns it off.
 - **auto_shutoff_minutes**: shuts the water OFF after this many minutes of non-stop flow. Default 0, which never shuts it off. Think about irrigation, pool filling and softener cycles before you set it. You turn the water back on yourself.
