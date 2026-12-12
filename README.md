@@ -1,5 +1,7 @@
 # Drop
 
+**FULLY COMPATIBLE WITH NEW EISY PLUGINS**
+
 **Version 2.0.0**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
