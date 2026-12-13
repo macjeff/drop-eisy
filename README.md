@@ -2,13 +2,13 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.1**
+**Version 2.0.2**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
 
-## New in 2.0.1
+## New in 2.0.2
 - **One program for every leak:** the controller shows Active Leaks, and leak devices send On when a leak starts and Off when it clears.
 - **Running-too-long alarm:** catch a running toilet, an open hose or a burst pipe.
 - **Water Use:** week, month, last month and year totals, overnight use, and water cost at your price.
@@ -24,7 +24,8 @@ Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks t
 - **Device health:** lowest battery, silent device and last leak, by name.
 - **Restart Plugin** command.
 
-## Fixed in 2.0.1
+## Fixed in 2.0.2
+- Cost fields showed the dollar sign after the number. They are now named **($)** and show two decimals.
 - Salt Level low was never shown.
 - Pump Status was never shown.
 - Alert sensors stopped updating after a plugin restart.
