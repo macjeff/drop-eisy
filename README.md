@@ -25,7 +25,7 @@ Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks t
 - **Restart Plugin** command.
 
 ## Fixed in 2.0.2
-- Cost fields showed the dollar sign after the number. They are now named **($)** and show two decimals.
+- Cost fields showed the dollar sign after the number. They are now named **($)**, without the sign after the number. Coming from 2.0.0 or 2.0.1, the plugin rebuilds **Water Use** and **Water History** once and restarts itself; your totals are kept. Move those two devices back if you had filed them in a folder.
 - Salt Level low was never shown.
 - Pump Status was never shown.
 - Alert sensors stopped updating after a plugin restart.
@@ -46,7 +46,7 @@ Your devices, names, folders and programs stay. After updating, restart each Hub
 ## Settings (Custom Parameters)
 They are added for you. Change a value, then press **Save Changes**.
 
-- **water_cost**: your price per 1,000 gallons, used for the cost fields. 0 shows $0.00. Add your sewer price if it is charged by water used. If your bill is per 100 cubic feet (CCF), divide that price by 0.748.
+- **water_cost**: your price per 1,000 gallons, used for the cost fields. 0 shows 0. Add your sewer price if it is charged by water used. If your bill is per 100 cubic feet (CCF), divide that price by 0.748.
 - **run_alarm_minutes**: minutes of non-stop water flow before *Running Too Long* turns on. Default 30. 0 turns the alarm off.
 - **low_pressure**: PSI below which *Low Pressure* turns on. Default 40.
 - **overnight_start** and **overnight_end**: hours (0-23) counted as overnight use. Default 1 and 5.
