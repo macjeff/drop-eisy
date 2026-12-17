@@ -2,11 +2,14 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.2**
+**Version 2.0.3**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
+
+## Fixed in 2.0.3
+- The salt sensor only reports when the salt level changes, so it no longer counts as "not reporting". It has its own setting, **salt_stale_hours**, default 720 (30 days).
 
 ## New in 2.0.2
 - **One program for every leak:** the controller shows Active Leaks, and leak devices send On when a leak starts and Off when it clears.
@@ -99,3 +102,12 @@ The button saves today's date in that device's line, clears the warning and star
 This plugin is not made or endorsed by Chandler Systems or DROP. It is a protection aid, not a guarantee: do not rely on it as your only leak protection. Devices are supported from their published data; not every model has been tested on real hardware.
 
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
+
+## Changelog
+
+### 2.0.3 - 12/17/2026
+- The salt sensor no longer shows as "not reporting". It only talks when the salt level changes, so it now has its own limit.
+- New setting salt_stale_hours, default 720 (30 days). Other devices are unchanged.
+
+### 2.0.2 - 12/13/2026
+- Money fields show as dollars. Water Use and History are rebuilt once when you update.
