@@ -1,5 +1,7 @@
 # Drop
 
+**Would you know if a toilet ran all night? Drop lets your eisy watch your water: leak alerts, long-run and unusual-use warnings, water cost and filter reminders.**
+
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
 **Version 2.0.3**
