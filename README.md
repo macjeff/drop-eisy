@@ -4,11 +4,16 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.5**
+**Version 2.0.6**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
+
+## Fixed in 2.0.6
+- 2.0.5 could not be installed or updated: its package contained stray hidden macOS files (names starting with ._), and the eisy refused Drop's device definitions (no devices, and "instance NLS is null" in the Admin Console). The package is clean now. If you installed 2.0.5, delete Drop in eisy-ui and install 2.0.6; a plain reinstall does not clear it.
+- Drop tries again if the eisy is not ready to take its device definitions, and logs an error instead of "sent" if the eisy refuses them.
+- The device definitions list the choice lists (Yes/No, On/Off, Normal/Low) the way the newer eisy software expects.
 
 ## New in 2.0.5
 - The steps to connect Drop to your eisy are now easy to find: **Connect your Drop system (one time)** below, and at the top of the plugin's configuration page. In the Drop app open **System | Advanced | Configure MQTT**, enter the eisy's IP address and port **1884**; any user name and password will do.
@@ -111,6 +116,10 @@ This plugin is not made or endorsed by Chandler Systems or DROP. It is a protect
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
 
 ## Changelog
+
+### 2.0.6 - 12/25/2026
+- Fixes 2.0.5, which could not be installed or updated (stray hidden macOS files in the package made the eisy refuse the device definitions). If you installed 2.0.5, delete Drop and install 2.0.6.
+- Drop retries if the eisy is not ready for its definitions.
 
 ### 2.0.5 - 12/24/2026
 - Connect-to-eisy steps added to the plugin help and this README (Drop app: System | Advanced | Configure MQTT, eisy IP address, port 1884).
