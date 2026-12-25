@@ -4,11 +4,16 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.3**
+**Version 2.0.5**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
+
+## New in 2.0.5
+- The steps to connect Drop to your eisy are now easy to find: **Connect your Drop system (one time)** below, and at the top of the plugin's configuration page. In the Drop app open **System | Advanced | Configure MQTT**, enter the eisy's IP address and port **1884**; any user name and password will do.
+- Bad values from a device (empty or not-a-number) are now skipped instead of being sent to the eisy, which rejected them with a "NaN" error.
+- Better notes inside the code on how the plugin is organised.
 
 ## Fixed in 2.0.3
 - The salt sensor only reports when the salt level changes, so it no longer counts as "not reporting". It has its own setting, **salt_stale_hours**, default 720 (30 days).
@@ -106,6 +111,11 @@ This plugin is not made or endorsed by Chandler Systems or DROP. It is a protect
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
 
 ## Changelog
+
+### 2.0.5 - 12/24/2026
+- Connect-to-eisy steps added to the plugin help and this README (Drop app: System | Advanced | Configure MQTT, eisy IP address, port 1884).
+- Empty or not-a-number device values are skipped instead of rejected by the eisy.
+- Better internal documentation.
 
 ### 2.0.3 - 12/17/2026
 - The salt sensor no longer shows as "not reporting". It only talks when the salt level changes, so it now has its own limit.
