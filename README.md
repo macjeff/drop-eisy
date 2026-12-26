@@ -4,11 +4,14 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.6**
+**Version 2.0.7**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
-**Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy.
+**Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy. Starting or scheduling a softener regeneration (run tonight / run now) is not supported; the Drop's published interface has no such command, so keep using the Drop app for that.
+
+## Fixed in 2.0.7
+- Fixed device maps for control. Water (All), Bypass and Protect Mode commands from eisy, including leak programs, now reach your Drop.
 
 ## Fixed in 2.0.6
 - 2.0.5 could not be installed or updated: its package contained stray hidden macOS files (names starting with ._), and the eisy refused Drop's device definitions (no devices, and "instance NLS is null" in the Admin Console). The package is clean now. If you installed 2.0.5, delete Drop in eisy-ui and install 2.0.6; a plain reinstall does not clear it.
@@ -116,6 +119,9 @@ This plugin is not made or endorsed by Chandler Systems or DROP. It is a protect
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
 
 ## Changelog
+
+### 2.0.7 - 12/26/2026
+- Fixed device maps for control.
 
 ### 2.0.6 - 12/25/2026
 - Fixes 2.0.5, which could not be installed or updated (stray hidden macOS files in the package made the eisy refuse the device definitions). If you installed 2.0.5, delete Drop and install 2.0.6.
