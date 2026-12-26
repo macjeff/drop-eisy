@@ -4,11 +4,14 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.9**
+**Version 2.0.10**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy. Starting or scheduling a softener regeneration (run tonight / run now) is not supported; the Drop's published interface has no such command, so keep using the Drop app for that.
+
+## Fixed in 2.0.10
+- The Protection Valve follows the hub's water state, so the two always show the same thing and never flip back and forth.
 
 ## Fixed in 2.0.9
 - The Protection Valve now turns the water on and off like the hub does, and the hub and the valve always show the same water state. Turn either one off (or on) and both follow. Before, the valve's On/Off on its own did not reach the valve.
@@ -127,6 +130,9 @@ This plugin is not made or endorsed by Chandler Systems or DROP. It is a protect
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
 
 ## Changelog
+
+### 2.0.10 - 12/26/2026
+- The Protection Valve follows the hub's water state, so the two always show the same thing and never flip back and forth.
 
 ### 2.0.9 - 12/26/2026
 - The Protection Valve now turns the water on and off like the hub does, and the hub and the valve always show the same water state.
