@@ -4,11 +4,16 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.7**
+**Version 2.0.8**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy. Starting or scheduling a softener regeneration (run tonight / run now) is not supported; the Drop's published interface has no such command, so keep using the Drop app for that.
+
+## New in 2.0.8
+**Turn on MQTT in the Drop app and then restart the Drop Hub once before using.** Drop shows this as a notice in eisy-ui until it has been done: Drop app | System | Advanced | Configure MQTT (your eisy's IP address, port 1884, any user name and password), then the hub menu (...) | Restart Hub.
+
+- A setup notice now pops up in eisy-ui: turn on MQTT in the Drop app, then restart the Drop Hub once, before using. It clears itself after the hub has been restarted.
 
 ## Fixed in 2.0.7
 - Fixed device maps for control. Water (All), Bypass and Protect Mode commands from eisy, including leak programs, now reach your Drop.
@@ -119,6 +124,9 @@ This plugin is not made or endorsed by Chandler Systems or DROP. It is a protect
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
 
 ## Changelog
+
+### 2.0.8 - 12/26/2026
+- A setup notice now pops up in eisy-ui: turn on MQTT in the Drop app and then restart the Drop Hub once before using.
 
 ### 2.0.7 - 12/26/2026
 - Fixed device maps for control.
