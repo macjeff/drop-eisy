@@ -2,13 +2,18 @@
 
 **Would you know if a toilet ran all night? Drop lets your eisy watch your water: leak alerts, long-run and unusual-use warnings, water cost and filter reminders.**
 
+NEW: Now supports UD Mobile and Alexa direct alerts (requires the [Alexa Devices plugin](https://github.com/macjeff/alexa-devices-eisy)).
+
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 2.0.10**
+**Version 2.1.0**
 
 Drop (Chandler Systems) water systems on Universal Devices eisy. The hub talks to your eisy directly over your home network, so status and control do not depend on the cloud.
 
 **Devices:** hub, softener, filter, salt sensor, protection valve, pump controller, leak detector, reverse osmosis filter and alert sensor. Water on/off, bypass and protect mode can be controlled from eisy. Starting or scheduling a softener regeneration (run tonight / run now) is not supported; the Drop's published interface has no such command, so keep using the Drop app for that.
+
+## New in 2.1.0
+- Now supports UD Mobile and Alexa direct alerts (requires the [Alexa Devices plugin](https://github.com/macjeff/alexa-devices-eisy)). Off until you turn them on.
 
 ## Fixed in 2.0.10
 - The Protection Valve follows the hub's water state, so the two always show the same thing and never flip back and forth.
@@ -116,6 +121,28 @@ The button saves today's date in that device's line, clears the warning and star
 - A service date of **0** or *Not set* means no last service date has been entered for that device.
 - *Running Too Long* is a warning. To shut the water off, make a program that does it.
 
+## Phone alerts (UD Mobile)
+
+Supports direct UD Mobile alerts, with no program to write: leaks, running too long, low pressure, possible slow leak, high use, water used while away, sump or alert sensor input, power lost, salt low, freeze warning, pump short cycling, service due, low batteries and devices not reporting. Off until you turn them on.
+
+1. On your phone, install the UD Mobile app, sign in to this eisy and allow notifications.
+2. In this plugin's Configuration, add a custom parameter named `phone_alerts` with the value `yes`, and Save.
+3. Optional: to alert one UD Mobile group only, add `alert_group` with the group's name exactly as UD Mobile shows it.
+4. Optional: add `alert_skip` with the alerts you do not want, separated by commas: leak, sensor input, power, salt, running water, pressure, slow leak, water use, away water, pump, freeze, service, bulb change, cartridge, low batteries, devices not reporting.
+5. Reload the eisy page, open the Drop controller node and press **Send Test Alert**.
+
+## Alexa alerts
+
+Supports Alexa alerts (requires the Alexa Devices plugin): your Echo says the same alerts. Off until you turn them on.
+
+1. Install **Alexa Devices**, version 2.1 or newer, from the eisy plugin store, and sign it in to Amazon. Page: https://github.com/macjeff/alexa-devices-eisy Forum: https://forum.universal-devices.com/topic/47873-alexa-devices-21-speaks-for-other-plugins/
+2. In this plugin's Configuration, add `alexa_alerts` with the value `yes`, and Save.
+3. Choose the Echo: `alexa_device` is its number in the Alexa Devices Target list (empty or 0 = All Devices).
+4. Optional: `alexa_message` for your own wording, with {what} where the alert goes. Start it with `[announce]` for a chime.
+5. Press **Send Test Alert**. The Echo says it within a few seconds.
+
+`alert_skip` applies to both. Alerts are checked once a minute, starting a few minutes after the plugin starts. They are extra notice only: keep the Drop app's own alerts on.
+
 ## Example programs
 - If the *Service Due* of a filter or softener, or *Bulb Change Due* of the UV Filter, is Yes: send a reminder that says which button to press afterwards.
 - If Drop *Items Needing Attention* is above 0: send a daily notification.
@@ -130,6 +157,9 @@ This plugin is not made or endorsed by Chandler Systems or DROP. It is a protect
 Based on udi-mqtt-pg3 (MIT License, Copyright (c) 2018 Andrey Pevnev). See LICENSE.md.
 
 ## Changelog
+
+### 2.1.0 - 12/27/2026
+- UD Mobile and Alexa direct alerts, with a Send Test Alert button. Off until you turn them on.
 
 ### 2.0.10 - 12/26/2026
 - The Protection Valve follows the hub's water state, so the two always show the same thing and never flip back and forth.

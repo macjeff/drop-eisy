@@ -1,0 +1,1566 @@
+{
+  "editors": [
+    {
+      "id": "BOOL",
+      "ranges": [
+        {
+          "uom": "2",
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "COUNT",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 500,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "LEAK",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "No Leak Detected",
+            "1": "Leak Detected"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "GPM",
+      "ranges": [
+        {
+          "uom": "143",
+          "min": 0,
+          "max": 10000
+        }
+      ]
+    },
+    {
+      "id": "GAL",
+      "ranges": [
+        {
+          "uom": "69",
+          "min": 0,
+          "max": 1000000
+        }
+      ]
+    },
+    {
+      "id": "PSI",
+      "ranges": [
+        {
+          "uom": "138",
+          "min": 0,
+          "max": 250
+        }
+      ]
+    },
+    {
+      "id": "ONOFF",
+      "ranges": [
+        {
+          "uom": "78",
+          "subset": "0,100"
+        }
+      ]
+    },
+    {
+      "id": "PMODE",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "Home",
+            "1": "Away",
+            "2": "Schedule"
+          },
+          "subset": "0,1,2"
+        }
+      ]
+    },
+    {
+      "id": "PERCENT",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "NOTIF",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "No New Notification",
+            "1": "Pending Notification"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "MINUTES",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 10000000
+        }
+      ]
+    },
+    {
+      "id": "SALT_LEVEL",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "Normal",
+            "1": "Low"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "TEMPF",
+      "ranges": [
+        {
+          "uom": "17",
+          "min": -40,
+          "max": 176,
+          "prec": 2
+        }
+      ]
+    },
+    {
+      "id": "PUMP_STAT",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "Off",
+            "1": "Running"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "PPM",
+      "ranges": [
+        {
+          "uom": "54",
+          "min": 0,
+          "max": 10000
+        }
+      ]
+    },
+    {
+      "id": "CART_LIFE",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "id": "ALERT",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "Normal",
+            "1": "Abnormal"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "BATTERY",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "PWLOST",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "No",
+            "1": "Yes"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "X_GAL",
+      "ranges": [
+        {
+          "uom": "69",
+          "min": 0,
+          "max": 100000000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_CASH",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 1000000,
+          "prec": 2
+        }
+      ]
+    },
+    {
+      "id": "X_MIN",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": -1,
+          "max": 10000000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_DAYS",
+      "ranges": [
+        {
+          "uom": "10",
+          "min": -1,
+          "max": 100000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_COUNT",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 1000000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_PCT",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 10000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_PSI",
+      "ranges": [
+        {
+          "uom": "138",
+          "min": 0,
+          "max": 250,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "X_YESNO",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "No",
+            "1": "Yes"
+          },
+          "subset": "0,1"
+        }
+      ]
+    },
+    {
+      "id": "DEVNAME",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "None"
+          },
+          "subset": "0"
+        }
+      ]
+    },
+    {
+      "id": "X_DAYSD",
+      "ranges": [
+        {
+          "uom": "10",
+          "min": -1,
+          "max": 100000,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "X_DATE",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 99999999,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_LEFT",
+      "ranges": [
+        {
+          "uom": "10",
+          "min": -1000000,
+          "max": 1000000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "X_ON",
+      "ranges": [
+        {
+          "uom": "25",
+          "names": {
+            "0": "Off",
+            "1": "On"
+          },
+          "subset": "0,1"
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "DROPCTRL",
+      "name": "Drop Controller",
+      "icon": "Irrigation",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "BOOL",
+          "name": "Plugin Running"
+        },
+        {
+          "id": "GV1",
+          "editor": "COUNT",
+          "name": "Active Leaks"
+        },
+        {
+          "id": "GV2",
+          "editor": "COUNT",
+          "name": "Low Batteries"
+        },
+        {
+          "id": "GV3",
+          "editor": "COUNT",
+          "name": "Devices Not Reporting"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_PCT",
+          "name": "Lowest Battery"
+        },
+        {
+          "id": "GV5",
+          "editor": "DEVNAME",
+          "name": "Lowest Battery Device"
+        },
+        {
+          "id": "GV6",
+          "editor": "DEVNAME",
+          "name": "Silent Device"
+        },
+        {
+          "id": "GV7",
+          "editor": "DEVNAME",
+          "name": "Last Leak Device"
+        },
+        {
+          "id": "GV8",
+          "editor": "X_DAYS",
+          "name": "Days Since Last Leak"
+        },
+        {
+          "id": "GV9",
+          "editor": "X_COUNT",
+          "name": "Items Needing Attention"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "DISCOVER",
+            "name": "Discover"
+          },
+          {
+            "id": "RESTART",
+            "name": "Restart Plugin"
+          },
+          {
+            "id": "TESTALERT",
+            "name": "Send Test Alert"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPHUB",
+      "name": "Hub",
+      "icon": "LampAndSwitch",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "LEAK",
+          "name": "Leak Detected"
+        },
+        {
+          "id": "WATERF",
+          "editor": "GPM",
+          "name": "Current Water Flow Rate"
+        },
+        {
+          "id": "GV2",
+          "editor": "GPM",
+          "name": "Peak Water Flow Rate Today"
+        },
+        {
+          "id": "WVOL",
+          "editor": "GAL",
+          "name": "Water Used Today"
+        },
+        {
+          "id": "GV3",
+          "editor": "GAL",
+          "name": "Average Water Used (30 Days)"
+        },
+        {
+          "id": "WATERP",
+          "editor": "PSI",
+          "name": "System Pressure"
+        },
+        {
+          "id": "GV4",
+          "editor": "PSI",
+          "name": "Low System Pressure Today"
+        },
+        {
+          "id": "GV5",
+          "editor": "PSI",
+          "name": "High System Pressure Today"
+        },
+        {
+          "id": "GV6",
+          "editor": "ONOFF",
+          "name": "Water (All)"
+        },
+        {
+          "id": "GV7",
+          "editor": "ONOFF",
+          "name": "Bypass"
+        },
+        {
+          "id": "GV8",
+          "editor": "PMODE",
+          "name": "Protect Mode Setting"
+        },
+        {
+          "id": "BATLVL",
+          "editor": "PERCENT",
+          "name": "Battery Level"
+        },
+        {
+          "id": "GV9",
+          "editor": "NOTIF",
+          "name": "Notifications"
+        },
+        {
+          "id": "GV10",
+          "editor": "MINUTES",
+          "name": "Minutes Water Running"
+        },
+        {
+          "id": "GV11",
+          "editor": "GAL",
+          "name": "Water Used Yesterday"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          },
+          {
+            "id": "WATER",
+            "name": "Water (All)",
+            "parameters": [
+              {
+                "id": "WCTRL",
+                "name": "Control",
+                "editor": "ONOFF",
+                "optional": false,
+                "init": "GV6"
+              }
+            ]
+          },
+          {
+            "id": "BYPASS",
+            "name": "Bypass",
+            "parameters": [
+              {
+                "id": "BPCTRL",
+                "name": "Control",
+                "editor": "ONOFF",
+                "optional": false,
+                "init": "GV7"
+              }
+            ]
+          },
+          {
+            "id": "PMODE",
+            "name": "Protection Mode",
+            "parameters": [
+              {
+                "id": "PMCTRL",
+                "name": "Setting",
+                "editor": "PMODE",
+                "optional": false,
+                "init": "GV8"
+              }
+            ]
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPSOFT",
+      "name": "Softener",
+      "icon": "Output",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "GPM",
+          "name": "Flow Rate"
+        },
+        {
+          "id": "GV7",
+          "editor": "ONOFF",
+          "name": "Bypass"
+        },
+        {
+          "id": "BATLVL",
+          "editor": "PERCENT",
+          "name": "Battery Level"
+        },
+        {
+          "id": "WVOL",
+          "editor": "GAL",
+          "name": "Capacity"
+        },
+        {
+          "id": "GV2",
+          "editor": "ONOFF",
+          "name": "Reserve Capacity In Use"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_DAYS",
+          "name": "Days Since Regeneration"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_COUNT",
+          "name": "Regenerations This Month"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_GAL",
+          "name": "Gallons Since Regeneration"
+        },
+        {
+          "id": "GV6",
+          "editor": "X_DAYSD",
+          "name": "Days of Capacity Left"
+        },
+        {
+          "id": "GV8",
+          "editor": "X_DATE",
+          "name": "Last Service Date"
+        },
+        {
+          "id": "GV9",
+          "editor": "X_DAYS",
+          "name": "Days Since Service"
+        },
+        {
+          "id": "GV10",
+          "editor": "X_LEFT",
+          "name": "Days Until Service Due"
+        },
+        {
+          "id": "GV11",
+          "editor": "X_YESNO",
+          "name": "Service Due"
+        },
+        {
+          "id": "GV12",
+          "editor": "X_DATE",
+          "name": "Next Service Due"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          },
+          {
+            "id": "BYPASS",
+            "name": "Bypass",
+            "parameters": [
+              {
+                "id": "BPCTRL",
+                "name": "Control",
+                "editor": "ONOFF",
+                "optional": false,
+                "init": "GV7"
+              }
+            ]
+          },
+          {
+            "id": "SERVICED",
+            "name": "Mark Serviced Today"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPFILT",
+      "name": "Filter",
+      "icon": "Output",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "GPM",
+          "name": "Flow Rate"
+        },
+        {
+          "id": "GV7",
+          "editor": "ONOFF",
+          "name": "Bypass"
+        },
+        {
+          "id": "BATLVL",
+          "editor": "PERCENT",
+          "name": "Battery Level"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV8",
+          "editor": "X_DATE",
+          "name": "Last Service Date"
+        },
+        {
+          "id": "GV9",
+          "editor": "X_DAYS",
+          "name": "Days Since Service"
+        },
+        {
+          "id": "GV10",
+          "editor": "X_LEFT",
+          "name": "Days Until Service Due"
+        },
+        {
+          "id": "GV11",
+          "editor": "X_YESNO",
+          "name": "Service Due"
+        },
+        {
+          "id": "GV12",
+          "editor": "X_DATE",
+          "name": "Next Service Due"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          },
+          {
+            "id": "BYPASS",
+            "name": "Bypass",
+            "parameters": [
+              {
+                "id": "BPCTRL",
+                "name": "Control",
+                "editor": "ONOFF",
+                "optional": false,
+                "init": "GV7"
+              }
+            ]
+          },
+          {
+            "id": "SERVICED",
+            "name": "Mark Serviced Today"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPSALT",
+      "name": "Salt Sensor",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "SALT_LEVEL",
+          "name": "Salt Level"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV1",
+          "editor": "X_DAYS",
+          "name": "Days Since Salt Added"
+        },
+        {
+          "id": "GV2",
+          "editor": "X_DAYS",
+          "name": "Days Salt Has Been Low"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPPV",
+      "name": "Protection Valve",
+      "icon": "Switch",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "LEAK",
+          "name": "Leak Detected"
+        },
+        {
+          "id": "WATERF",
+          "editor": "GPM",
+          "name": "Flow Rate"
+        },
+        {
+          "id": "GV6",
+          "editor": "ONOFF",
+          "name": "Water (Valve)"
+        },
+        {
+          "id": "BATLVL",
+          "editor": "PERCENT",
+          "name": "Battery Level"
+        },
+        {
+          "id": "WATERP",
+          "editor": "PSI",
+          "name": "System Pressure"
+        },
+        {
+          "id": "WATERT",
+          "editor": "TEMPF",
+          "name": "Temperature"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          },
+          {
+            "id": "WATER",
+            "name": "Water (Valve)",
+            "parameters": [
+              {
+                "id": "WCTRL",
+                "name": "Control",
+                "editor": "ONOFF",
+                "optional": false,
+                "init": "GV6"
+              }
+            ]
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPPC",
+      "name": "Pump Control",
+      "icon": "Switch",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "LEAK",
+          "name": "Leak Detected"
+        },
+        {
+          "id": "WATERF",
+          "editor": "GPM",
+          "name": "Flow Rate"
+        },
+        {
+          "id": "WATERP",
+          "editor": "PSI",
+          "name": "System Pressure"
+        },
+        {
+          "id": "GV2",
+          "editor": "PUMP_STAT",
+          "name": "Pump Status"
+        },
+        {
+          "id": "WATERT",
+          "editor": "TEMPF",
+          "name": "Temperature"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_COUNT",
+          "name": "Pump Cycles Today"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_MIN",
+          "name": "Pump Run Minutes Today"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_YESNO",
+          "name": "Short Cycling"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPLEAK",
+      "name": "Leak Detector",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "LEAK",
+          "name": "Leak Detected"
+        },
+        {
+          "id": "BATLVL",
+          "editor": "PERCENT",
+          "name": "Battery Level"
+        },
+        {
+          "id": "WATERT",
+          "editor": "TEMPF",
+          "name": "Temperature"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV1",
+          "editor": "X_YESNO",
+          "name": "Freeze Warning"
+        },
+        {
+          "id": "GV2",
+          "editor": "X_DAYS",
+          "name": "Days Since Last Leak"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPRO",
+      "name": "Reverse Osmosis Filter",
+      "icon": "Output",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "LEAK",
+          "name": "Leak Detected"
+        },
+        {
+          "id": "GV1",
+          "editor": "PPM",
+          "name": "Inlet Water TDS"
+        },
+        {
+          "id": "GV2",
+          "editor": "PPM",
+          "name": "Outlet Water TDS"
+        },
+        {
+          "id": "GV3",
+          "editor": "CART_LIFE",
+          "name": "Remaining Life (Cart#1)"
+        },
+        {
+          "id": "GV4",
+          "editor": "CART_LIFE",
+          "name": "Remaining Life (Cart#2)"
+        },
+        {
+          "id": "GV5",
+          "editor": "CART_LIFE",
+          "name": "Remaining Life (Cart#3)"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV6",
+          "editor": "X_YESNO",
+          "name": "Replace Cartridge"
+        },
+        {
+          "id": "GV7",
+          "editor": "X_PCT",
+          "name": "TDS Removed"
+        },
+        {
+          "id": "GV8",
+          "editor": "X_DATE",
+          "name": "Last Service Date"
+        },
+        {
+          "id": "GV9",
+          "editor": "X_DAYS",
+          "name": "Days Since Service"
+        },
+        {
+          "id": "GV10",
+          "editor": "X_LEFT",
+          "name": "Days Until Service Due"
+        },
+        {
+          "id": "GV11",
+          "editor": "X_YESNO",
+          "name": "Service Due"
+        },
+        {
+          "id": "GV12",
+          "editor": "X_DATE",
+          "name": "Next Service Due"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          },
+          {
+            "id": "SERVICED",
+            "name": "Mark Serviced Today"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPALRT",
+      "name": "Alert Sensor",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "ALERT",
+          "name": "Input State"
+        },
+        {
+          "id": "BATLVL",
+          "editor": "BATTERY",
+          "name": "Battery Level"
+        },
+        {
+          "id": "GV1",
+          "editor": "TEMPF",
+          "name": "Temperature"
+        },
+        {
+          "id": "GV2",
+          "editor": "PWLOST",
+          "name": "Power Lost"
+        },
+        {
+          "id": "GV20",
+          "editor": "MINUTES",
+          "name": "Minutes Since Last Report"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_COUNT",
+          "name": "Power Outages"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_MIN",
+          "name": "Minutes Without Power"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_DAYS",
+          "name": "Days Since Input Triggered"
+        },
+        {
+          "id": "GV6",
+          "editor": "X_COUNT",
+          "name": "Times Input Triggered"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPUSE",
+      "name": "Water Use",
+      "icon": "Irrigation",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "X_GAL",
+          "name": "Used This Month"
+        },
+        {
+          "id": "GV1",
+          "editor": "X_GAL",
+          "name": "Used This Week"
+        },
+        {
+          "id": "GV2",
+          "editor": "X_GAL",
+          "name": "Used Last Month"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_GAL",
+          "name": "Used This Year"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_CASH",
+          "name": "Water Cost Today ($)"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_CASH",
+          "name": "Water Cost Yesterday ($)"
+        },
+        {
+          "id": "GV6",
+          "editor": "X_CASH",
+          "name": "Water Cost This Month ($)"
+        },
+        {
+          "id": "GV7",
+          "editor": "X_PCT",
+          "name": "Today Compared With Average"
+        },
+        {
+          "id": "GV8",
+          "editor": "X_GAL",
+          "name": "Overnight Use"
+        },
+        {
+          "id": "GV9",
+          "editor": "X_MIN",
+          "name": "Longest Run Today"
+        },
+        {
+          "id": "GV10",
+          "editor": "X_MIN",
+          "name": "Minutes Since Water Ran"
+        },
+        {
+          "id": "GV11",
+          "editor": "X_GAL",
+          "name": "Used While Away Today"
+        },
+        {
+          "id": "GV12",
+          "editor": "X_GAL",
+          "name": "Projected This Month"
+        },
+        {
+          "id": "GV13",
+          "editor": "X_CASH",
+          "name": "Projected Cost This Month ($)"
+        },
+        {
+          "id": "GV14",
+          "editor": "X_GAL",
+          "name": "Daily Average (7 Days)"
+        },
+        {
+          "id": "GV15",
+          "editor": "X_GAL",
+          "name": "Highest Day"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPWTCH",
+      "name": "Water Watch",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "X_YESNO",
+          "name": "Running Too Long"
+        },
+        {
+          "id": "GV1",
+          "editor": "X_YESNO",
+          "name": "Low Pressure"
+        },
+        {
+          "id": "GV2",
+          "editor": "X_PSI",
+          "name": "Lowest Pressure (7 Days)"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_PSI",
+          "name": "Highest Pressure (7 Days)"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_YESNO",
+          "name": "Possible Slow Leak"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_YESNO",
+          "name": "High Use Today"
+        },
+        {
+          "id": "GV6",
+          "editor": "X_YESNO",
+          "name": "Water Used While Away"
+        },
+        {
+          "id": "GV7",
+          "editor": "X_COUNT",
+          "name": "Automatic Shutoffs"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPHIST",
+      "name": "Water History",
+      "icon": "Irrigation",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "X_GAL",
+          "name": "This Year"
+        },
+        {
+          "id": "GV1",
+          "editor": "X_GAL",
+          "name": "January"
+        },
+        {
+          "id": "GV2",
+          "editor": "X_GAL",
+          "name": "February"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_GAL",
+          "name": "March"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_GAL",
+          "name": "April"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_GAL",
+          "name": "May"
+        },
+        {
+          "id": "GV6",
+          "editor": "X_GAL",
+          "name": "June"
+        },
+        {
+          "id": "GV7",
+          "editor": "X_GAL",
+          "name": "July"
+        },
+        {
+          "id": "GV8",
+          "editor": "X_GAL",
+          "name": "August"
+        },
+        {
+          "id": "GV9",
+          "editor": "X_GAL",
+          "name": "September"
+        },
+        {
+          "id": "GV10",
+          "editor": "X_GAL",
+          "name": "October"
+        },
+        {
+          "id": "GV11",
+          "editor": "X_GAL",
+          "name": "November"
+        },
+        {
+          "id": "GV12",
+          "editor": "X_GAL",
+          "name": "December"
+        },
+        {
+          "id": "GV13",
+          "editor": "X_GAL",
+          "name": "Last Year"
+        },
+        {
+          "id": "GV14",
+          "editor": "X_GAL",
+          "name": "Monthly Average"
+        },
+        {
+          "id": "GV15",
+          "editor": "X_GAL",
+          "name": "Highest Month"
+        },
+        {
+          "id": "GV16",
+          "editor": "X_CASH",
+          "name": "Cost This Year ($)"
+        },
+        {
+          "id": "GV17",
+          "editor": "X_CASH",
+          "name": "Cost Last Year ($)"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "DROPUV",
+      "name": "UV Filter",
+      "icon": "LampAndSwitch",
+      "properties": [
+        {
+          "id": "ST",
+          "editor": "X_ON",
+          "name": "UV Light"
+        },
+        {
+          "id": "GV1",
+          "editor": "X_DATE",
+          "name": "Bulb Last Changed"
+        },
+        {
+          "id": "GV2",
+          "editor": "X_DAYS",
+          "name": "Days Since Bulb Change"
+        },
+        {
+          "id": "GV3",
+          "editor": "X_LEFT",
+          "name": "Days Until Bulb Due"
+        },
+        {
+          "id": "GV4",
+          "editor": "X_YESNO",
+          "name": "Bulb Change Due"
+        },
+        {
+          "id": "GV5",
+          "editor": "X_DATE",
+          "name": "Next Bulb Change"
+        }
+      ],
+      "cmds": {
+        "sends": [
+          {
+            "id": "DON",
+            "name": "On"
+          },
+          {
+            "id": "DOF",
+            "name": "Off"
+          }
+        ],
+        "accepts": [
+          {
+            "id": "QUERY",
+            "name": "Query"
+          },
+          {
+            "id": "SERVICED",
+            "name": "Bulb Changed Today"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ],
+  "linkdefs": []
+}
