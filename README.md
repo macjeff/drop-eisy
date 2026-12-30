@@ -2,7 +2,7 @@
 
 **Would you know if a toilet ran all night? Drop lets your eisy watch your water: leak alerts, long-run and unusual-use warnings, water cost and filter reminders.**
 
-**Version 2.1.2:** the Configuration help now explains the plugin-problem alert settings (`Alert on plugin problem to UD Mobile` and `Alert on plugin problem to Alexa`).
+**Version 2.5.0:** the Echo for Alexa alerts can now be chosen by its name or its number, and the Alexa instructions are rewritten step by step.
 
 NEW: Now supports UD Mobile and Alexa direct alerts (requires the [Alexa Devices plugin](https://github.com/macjeff/alexa-devices-eisy)).
 
