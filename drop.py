@@ -705,10 +705,10 @@ class DropHub(extras.SafeNode):
         {"driver": "GV4", "value": 0, "uom": 138},
         #high system pressure today
         {"driver": "GV5", "value": 0, "uom": 138},
-        #water on/off
-        {"driver": "GV6", "value": 0, "uom": 78},
+        #water on/off: no value until the hub reports it (a start-up default of Off looked like the water was shut off)
+        {"driver": "GV6", "value": None, "uom": 78},
         #bypass on/off
-        {"driver": "GV7", "value": 0, "uom": 78},
+        {"driver": "GV7", "value": None, "uom": 78},
         #pMode
         {"driver": "GV8", "value": 0, "uom": 25},
         #bat level
@@ -1111,8 +1111,8 @@ class DropPV(extras.SafeNode):
         {"driver": "ST", "value": 0, "uom": 25},
         #current water flow
         {"driver": "WATERF", "value": 0, "uom": 143},
-        #water on/off
-        {"driver": "GV6", "value": 0, "uom": 78},
+        #water on/off: no value until the hub reports it (the valve follows the hub)
+        {"driver": "GV6", "value": None, "uom": 78},
         #bat level
         {"driver": "BATLVL", "value": 0, "uom": 51},
         #current system pressure
